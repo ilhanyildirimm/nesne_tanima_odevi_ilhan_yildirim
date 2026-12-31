@@ -1,11 +1,10 @@
-"""Önceden eğitilmiş YOLO modelini kendi sınıflarımızla eğitir."""
+"""Önceden eğitilmiş YOLO modelini kendi sınıflarımızla eğitimi."""
 import shutil
 from pathlib import Path
 
 from ultralytics import YOLO
 
-# Parlaklık, kaydırma ve yatay çevirme YOLO'da varsayılan olarak açık.
-# Buradakiler modelin fotoğrafları ezberlemesini zorlaştırır.
+
 AYARLAR = {
     "degrees": 5,            # hafif döndür
     "scale": 0.7,            # nesneleri daha çok büyütüp küçült
