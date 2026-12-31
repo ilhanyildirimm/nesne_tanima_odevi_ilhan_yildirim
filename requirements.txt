@@ -1,0 +1,8 @@
+ultralytics
+rapidocr>=3.10.1
+onnxruntime
+opencv-python
+numpy
+matplotlib
+pillow
+gradio

@@ -1,0 +1,46 @@
+[
+  {
+    "gorsel": "crosswalk.jpg",
+    "sinif": "lamba_diregi",
+    "guven": 0.735,
+    "x": 5409,
+    "y": 1380,
+    "genislik": 226,
+    "yukseklik": 746,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:08"
+  },
+  {
+    "gorsel": "crosswalk.jpg",
+    "sinif": "lamba_diregi",
+    "guven": 0.691,
+    "x": 618,
+    "y": 1203,
+    "genislik": 298,
+    "yukseklik": 1062,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:08"
+  },
+  {
+    "gorsel": "crosswalk.jpg",
+    "sinif": "lamba_diregi",
+    "guven": 0.491,
+    "x": 5324,
+    "y": 1687,
+    "genislik": 126,
+    "yukseklik": 379,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:08"
+  },
+  {
+    "gorsel": "crosswalk.jpg",
+    "sinif": "lamba_diregi",
+    "guven": 0.432,
+    "x": 1000,
+    "y": 1798,
+    "genislik": 90,
+    "yukseklik": 297,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:08"
+  }
+]

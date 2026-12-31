@@ -1,0 +1,90 @@
+[
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "bina",
+    "guven": 0.761,
+    "x": 6718,
+    "y": 545,
+    "genislik": 1470,
+    "yukseklik": 1707,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:35"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "bina",
+    "guven": 0.719,
+    "x": 314,
+    "y": 1325,
+    "genislik": 986,
+    "yukseklik": 747,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:35"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "bina",
+    "guven": 0.709,
+    "x": 5384,
+    "y": 1194,
+    "genislik": 680,
+    "yukseklik": 921,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:35"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "tabela",
+    "guven": 0.56,
+    "x": 2986,
+    "y": 1706,
+    "genislik": 160,
+    "yukseklik": 70,
+    "metin": "LEADING BUILDINGS",
+    "tarih": "2026-12-31 12:14:36"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "cop_konteyneri",
+    "guven": 0.418,
+    "x": 3289,
+    "y": 2101,
+    "genislik": 108,
+    "yukseklik": 164,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:36"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "bina",
+    "guven": 0.381,
+    "x": 1224,
+    "y": 377,
+    "genislik": 3648,
+    "yukseklik": 1957,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:36"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "tabela",
+    "guven": 0.38,
+    "x": 3464,
+    "y": 1693,
+    "genislik": 229,
+    "yukseklik": 97,
+    "metin": "BETHMANN BANK ABN AMR0",
+    "tarih": "2026-12-31 12:14:36"
+  },
+  {
+    "gorsel": "schadowplatz.jpg",
+    "sinif": "bina",
+    "guven": 0.321,
+    "x": 3497,
+    "y": 385,
+    "genislik": 3473,
+    "yukseklik": 1651,
+    "metin": "",
+    "tarih": "2026-12-31 12:14:36"
+  }
+]
