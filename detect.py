@@ -1,4 +1,4 @@
-"""Görselde nesne tespiti yapar, kutuları çizer, sonucu kaydeder."""
+"""Görselde nesne tespiti yapan, kutuları çizen ve sonucu kaydeden bölüm."""
 import json
 from datetime import datetime
 from pathlib import Path
